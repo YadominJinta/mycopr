@@ -32,7 +32,7 @@
 %global __requires_exclude_from ^%{_libdir}/zed/lib/.*$
 
 Name:           zed
-Version:        1.32.0
+Version:        1.33.0
 Release:        1%{?dist}
 Summary:        High-performance, multiplayer code editor
 # 上游 README：primarily GPL-3.0-or-later, with Apache-2.0 components where marked
@@ -161,6 +161,8 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{app_id}.desktop
 %{_datadir}/metainfo/%{app_id}.metainfo.xml
 
 %changelog
+* Mon Dec 21 2026 github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> - 1.33.0-1
+- Update to 1.33.0
 * Mon Dec 14 2026 github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> - 1.32.0-1
 - Update to 1.32.0
 * Mon Dec 07 2026 github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> - 1.31.0-1

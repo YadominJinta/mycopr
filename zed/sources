@@ -3,8 +3,8 @@
 #
 # 注意 zed 的两个 tarball 都写成 all：COPR 一次构建只生成一个 SRPM、所有 chroot 共用，
 # 所以 SRPM 里必须两个架构的包都有，构建时由 spec 用 %ifarch 选一个解包。
-zed-linux-x86_64.tar.gz	all	ce164b3f1f92cc947379c6c1dad359d0d7ac05fe1439a5ef387f4ddbc2a8221c	https://github.com/zed-industries/zed/releases/download/v1.32.0/zed-linux-x86_64.tar.gz
-zed-linux-aarch64.tar.gz	all	5d173bfe96b879093257d32e0aaa0d4c80911cb9ac553626a10f151d1eae1372	https://github.com/zed-industries/zed/releases/download/v1.32.0/zed-linux-aarch64.tar.gz
-zed.metainfo.xml.in	all	7ef9505c4a11ed02eccd22aa8dc7a1c7b07f87a566c639e6fc469d9f7ea34a4c	https://raw.githubusercontent.com/zed-industries/zed/v1.32.0/crates/zed/resources/flatpak/zed.metainfo.xml.in
-LICENSE-APACHE	all	752daf2fb234ca4a1fa372c073fe127f44b7b90fd2529ae44273a64f9d53da7a	https://raw.githubusercontent.com/zed-industries/zed/v1.32.0/LICENSE-APACHE
-LICENSE-GPL	all	0aa0322ea494da441088e4d9144c6720bf99d9e2e1eefcd29d1f58b19b5c4246	https://raw.githubusercontent.com/zed-industries/zed/v1.32.0/LICENSE-GPL
+zed-linux-x86_64.tar.gz	all	6faf1458d6b77315b9db8d1e5d2ce8d38bf0b0ed31b70d546abc040760da3eba	https://github.com/zed-industries/zed/releases/download/v1.33.0/zed-linux-x86_64.tar.gz
+zed-linux-aarch64.tar.gz	all	c5070589df922cdad12f247d2da66229a79baf648961171fcf6bd4e5b463158f	https://github.com/zed-industries/zed/releases/download/v1.33.0/zed-linux-aarch64.tar.gz
+zed.metainfo.xml.in	all	7ef9505c4a11ed02eccd22aa8dc7a1c7b07f87a566c639e6fc469d9f7ea34a4c	https://raw.githubusercontent.com/zed-industries/zed/v1.33.0/crates/zed/resources/flatpak/zed.metainfo.xml.in
+LICENSE-APACHE	all	752daf2fb234ca4a1fa372c073fe127f44b7b90fd2529ae44273a64f9d53da7a	https://raw.githubusercontent.com/zed-industries/zed/v1.33.0/LICENSE-APACHE
+LICENSE-GPL	all	0aa0322ea494da441088e4d9144c6720bf99d9e2e1eefcd29d1f58b19b5c4246	https://raw.githubusercontent.com/zed-industries/zed/v1.33.0/LICENSE-GPL

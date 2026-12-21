@@ -3,9 +3,9 @@
 #
 # 两个 tarball 都写成 all：COPR 一次构建只生成一个 SRPM、所有 chroot 共用，
 # 所以 SRPM 里必须两个架构的包都有，构建时由 spec 用 ifarch 选一个解包。
-zen.linux-x86_64.tar.xz	all	2996c430c1d3e69cc0e18d562d42beaf10749a6b44c8f9104e145cee1e7f951d	https://github.com/zen-browser/desktop/releases/download/1.26b/zen.linux-x86_64.tar.xz
-zen.linux-aarch64.tar.xz	all	15beb0ae577bf3d8338e89cf21c0841a233519b3ad8dd35aa399e52d11409539	https://github.com/zen-browser/desktop/releases/download/1.26b/zen.linux-aarch64.tar.xz
-app.zen_browser.zen.desktop	all	14777557b684e85a5c91073d272bbb4b3297d52fe27dd5a5f85e66480d4c799b	https://raw.githubusercontent.com/zen-browser/flatpak/1.26b/app.zen_browser.zen.desktop
-app.zen_browser.zen.metainfo.xml	all	7d9a87f8fc061f2013f5f3b062084fad135b5bf5a37a4ee8138c9ac077269c89	https://raw.githubusercontent.com/zen-browser/flatpak/1.26b/app.zen_browser.zen.metainfo.xml
-app.zen_browser.zen.svg	all	a03f440c7cefdbd9a1646296d12344b3a0a41920ce4198a9bee4f4dc890cb6a5	https://raw.githubusercontent.com/zen-browser/flatpak/1.26b/icons/app.zen_browser.zen.svg
-LICENSE	all	c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30	https://raw.githubusercontent.com/zen-browser/desktop/1.26b/LICENSE
+zen.linux-x86_64.tar.xz	all	5191e6107b8bd476addcc1e0997a35f4eb9092a106761578c32f75b9f58a25a9	https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.linux-x86_64.tar.xz
+zen.linux-aarch64.tar.xz	all	59dff27c93866288beced9a6eaa8d54acc6ec7729db13f4dfbdd1777f98686b7	https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.linux-aarch64.tar.xz
+app.zen_browser.zen.desktop	all	14777557b684e85a5c91073d272bbb4b3297d52fe27dd5a5f85e66480d4c799b	https://raw.githubusercontent.com/zen-browser/flatpak/1.27.1b/app.zen_browser.zen.desktop
+app.zen_browser.zen.metainfo.xml	all	b81943df99c3c0bcd6dba4d2625b092361056150eca3998880cbbe32ce188f3c	https://raw.githubusercontent.com/zen-browser/flatpak/1.27.1b/app.zen_browser.zen.metainfo.xml
+app.zen_browser.zen.svg	all	a03f440c7cefdbd9a1646296d12344b3a0a41920ce4198a9bee4f4dc890cb6a5	https://raw.githubusercontent.com/zen-browser/flatpak/1.27.1b/icons/app.zen_browser.zen.svg
+LICENSE	all	c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30	https://raw.githubusercontent.com/zen-browser/desktop/1.27.1b/LICENSE
