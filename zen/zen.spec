@@ -35,7 +35,7 @@
 %global __requires_exclude ^(%%(find %{buildroot}%{appdir} -name '*.so' | xargs -n1 basename | sort -u | paste -s -d '|' -))
 
 Name:           zen-browser
-Version:        1.27.1b
+Version:        1.28b
 Release:        1%{?dist}
 Summary:        Privacy-focused web browser based on Firefox
 # 上游 metainfo 里写的就是 MPL-2.0（tarball 里还带了一批第三方组件，许可清单打包在 omni.ja 中）
@@ -162,6 +162,8 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/%{app_id}
 %{_datadir}/metainfo/%{app_id}.metainfo.xml
 
 %changelog
+* Mon Dec 28 2026 github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> - 1.28b-1
+- Update to 1.28b
 * Mon Dec 21 2026 github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> - 1.27.1b-1
 - Update to 1.27.1b
 * Mon Dec 14 2026 github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> - 1.26b-1
